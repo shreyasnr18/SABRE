@@ -23,7 +23,7 @@ Instead of digging up roads to bury wire sensors or buying ₹30 Lakh/junction G
 3. **It Flushes the Chokepoint Automatically:** SABRE adds a bounded **+24 second green extension** to clear the bottleneck before gridlock forms, and prioritizes trapped ambulances.
 
 
-## 3. System Architecture Diagram
+## 3. System Architecture 
 
 SABRE is built as a **Three-Tier Cyber-Physical Edge Architecture** that separates video perception, traffic physics, and signal control:
 
