@@ -14,7 +14,7 @@ Urban surface roads in Indian metropolitan cities—especially Bengaluru's key c
 
 ---
 
-## 2. The Solution (In Plain English)
+## 2. The Solution 
 
 Instead of digging up roads to bury wire sensors or buying ₹30 Lakh/junction GPU servers, **SABRE** is pure software that plugs into **existing municipal CCTV cameras** and runs on a **standard, low-cost x86 CPU**:
 
