@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<viewsettings>
+    <scheme name="real world">
+        <opengl dither="0" />
+        <background backgroundColor="255,255,255" showGrid="0" />
+        
+        
+        <edges laneEdgeMode="0" scaleMode="0" laneShowBorders="1" showBikeMarkings="0" showLinkDecals="1" showLinkRules="1" hideConnectors="0" widthExaggeration="1.00" minSize="1.00" edgeName_show="1" streetName_show="1" edgeName_size="36.00" edgeName_color="15,23,42" streetName_size="36.00" streetName_color="15,23,42">
+            <colorScheme name="uniform">
+                <entry color="160,160,160" />
+            </colorScheme>
+        </edges>
+
+        
+        <vehicles vehicleMode="0" vehicleQuality="2" vehicle_minSize="4.00" vehicle_exaggeration="2.50" vehicle_constantSize="0" showBlinker="1" vehicleName_show="1" vehicleName_size="44.00" vehicleName_color="20,20,20" vehicleName_constantSize="1" vehicleSpeed_show="1" vehicleSpeed_size="38.00" vehicleSpeed_color="250,204,21">
+            <colorScheme name="given vehicle/type/route color">
+                <entry color="41,128,185" />
+            </colorScheme>
+        </vehicles>
+
+        
+        <junctions junctionMode="0" drawShape="1" drawCrossingsAndWalkingareas="1" junction_minSize="1.00" junction_exaggeration="1.00">
+            <colorScheme name="uniform">
+                <entry color="140,140,140" />
+            </colorScheme>
+        </junctions>
+
+        <legend showSizeLegend="1" />
+    </scheme>
+
+    
+    <viewport zoom="280.00" x="10.00" y="40.00" angle="0.00" />
+    <delay value="40.00" />
+</viewsettings>

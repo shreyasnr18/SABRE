@@ -1,0 +1,6 @@
+<nodes>
+    <node id="node_start" x="0.0" y="-10.0" type="priority"/>
+    <node id="node_split" x="0.0" y="35.0" type="priority"/>
+    <node id="node_end" x="0.0" y="85.0" type="priority"/>
+    <node id="node_slip" x="25.0" y="55.0" type="priority"/>
+</nodes>

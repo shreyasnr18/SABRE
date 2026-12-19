@@ -1,0 +1,33 @@
+{
+    "description": "Camera to Ground-Plane Homography Calibration (Bengaluru Junction / Road Corridor)",
+    "image_size": [
+        1280,
+        720
+    ],
+    "road_width_m": 15.0,
+    "road_length_m": 60.0,
+    "src_trapezoid": [
+        [
+            30.0,
+            715.0
+        ],
+        [
+            620.0,
+            715.0
+        ],
+        [
+            520.0,
+            140.0
+        ],
+        [
+            250.0,
+            140.0
+        ]
+    ],
+    "corners_order": [
+        "Point 1: Bottom-Left (near)",
+        "Point 2: Bottom-Right (near)",
+        "Point 3: Top-Right (far)",
+        "Point 4: Top-Left (far)"
+    ]
+}

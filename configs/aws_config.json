@@ -1,0 +1,14 @@
+{
+    "aws_iot_endpoint": "your-iot-endpoint.iot.ap-south-1.amazonaws.com",
+    "port": 8883,
+    "client_id": "traffic-digital-twin-bengaluru-01",
+    "topic": "traffic/bengaluru/telemetry",
+    "root_ca_path": "certs/AmazonRootCA1.pem",
+    "cert_path": "certs/device.pem.crt",
+    "key_path": "certs/private.pem.key",
+    "enabled": false,
+    "dry_run": true,
+    "rate_limit_hz": 1.0,
+    "junction_id": "bengaluru_junction_01"
+}
+

@@ -1,0 +1,31 @@
+<routes>
+    <!-- Explicit Physical Indian Traffic Vehicle Types -->
+    <!-- Auto: Auto-rickshaw (yellow) -->
+    <vType id="auto" length="2.8" width="1.3" maxSpeed="13.9" accel="1.8" decel="3.5" 
+           sigma="0.5" minGap="0.8" color="yellow" guiShape="delivery"/>
+
+    <!-- Bike: Two-wheeler / Motorcycle (blue) -->
+    <vType id="bike" length="1.9" width="0.8" maxSpeed="16.6" accel="2.5" decel="4.5" 
+           sigma="0.6" minGap="0.5" color="blue" guiShape="motorcycle"/>
+
+    <!-- Bus: Heavy passenger transport (red) -->
+    <vType id="bus" length="11.5" width="2.6" maxSpeed="12.0" accel="1.2" decel="2.2" 
+           sigma="0.3" minGap="1.5" color="red" guiShape="bus"/>
+
+    <!-- Truck: Freight transport / commercial vehicle (white) -->
+    <vType id="truck" length="9.5" width="2.5" maxSpeed="11.0" accel="1.0" decel="2.0" 
+           sigma="0.3" minGap="1.5" color="white" guiShape="truck"/>
+
+    <!-- Car: Light passenger vehicle (cyan) -->
+    <vType id="car" length="4.5" width="1.8" maxSpeed="18.0" accel="2.2" decel="4.0" 
+           sigma="0.5" minGap="1.0" color="cyan" guiShape="passenger"/>
+
+    <!-- Fallback default vehicle type -->
+    <vType id="vehicle" length="4.5" width="1.8" maxSpeed="18.0" accel="2.2" decel="4.0" 
+           sigma="0.5" minGap="1.0" color="cyan" guiShape="passenger"/>
+
+    <route id="route_main" edges="edge_main_in edge_main_out"/>
+    <route id="route_slip" edges="edge_main_in edge_slip"/>
+    <route id="route_main_out" edges="edge_main_out"/>
+    <route id="route_slip_out" edges="edge_slip"/>
+</routes>

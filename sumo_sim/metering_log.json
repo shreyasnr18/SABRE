@@ -1,0 +1,22 @@
+[
+    {
+        "timestamp_unix": 1793859135.75,
+        "sim_time_sec": 0.33,
+        "frame_idx": 10,
+        "decision": "THROTTLE_GREEN_LIGHT",
+        "reason": "Downstream occupancy exceeded 75% or lookahead gridlock detected",
+        "metrics": {
+            "downstream_occupancy_pct": 2.2,
+            "occupied_road_area_m2": 20.0,
+            "total_road_area_m2": 900.0,
+            "predicted_queue_length_m": 112.0,
+            "predicted_gridlock_in_2_min": true
+        },
+        "signal_control": {
+            "nominal_green_duration_sec": 45,
+            "throttle_reduction_sec": 15,
+            "adjusted_green_duration_sec": 30,
+            "metering_state": "ACTIVE"
+        }
+    }
+]
